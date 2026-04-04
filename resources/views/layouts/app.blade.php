@@ -25,7 +25,6 @@
     <!-- Navigation -->
     <nav class="nav-bar" id="navbar">
         <div class="nav-logo">
-            <span class="logo-icon">✈</span>
             <span class="logo-text">SKY<span class="logo-accent">PORT</span></span>
         </div>
 

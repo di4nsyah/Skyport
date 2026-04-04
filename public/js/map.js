@@ -15,7 +15,7 @@
         minZoom: 2,
         maxZoom: 18,
         tileUrls: {
-            dark:      'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+            dark:      'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
             satellite: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
             terrain:   'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',
         },
@@ -79,17 +79,18 @@
         const size  = count > 500 ? 44 : count > 100 ? 38 : 32;
 
         return L.divIcon({
-            html: `<div style="
-                width:${size}px; height:${size}px;
-                background:rgba(0,194,255,0.12);
-                border:1px solid rgba(0,194,255,0.4);
-                border-radius:50%;
-                display:flex; align-items:center; justify-content:center;
-                font-family:Orbitron,monospace;
-                font-size:10px; font-weight:700;
-                color:#EAF2FF;
-                box-shadow: 0 0 10px rgba(0,194,255,0.2);
-            ">${formatCount(count)}</div>`,
+        html: `<div style="
+            width:${size}px; height:${size}px;
+            background:rgba(245, 168, 0, 0.15);
+            border:1.5px solid rgba(245, 168, 0, 0.6);
+            border-radius:50%;
+            display:flex; align-items:center; justify-content:center;
+            font-family:Orbitron,monospace;
+            font-size:10px; font-weight:700;
+            color:#0A0A0A;
+            box-shadow: 0 2px 12px rgba(245,168,0,0.2);
+            backdrop-filter: blur(8px);
+        ">${formatCount(count)}</div>`,
             className: '',
             iconSize: [size, size],
         });

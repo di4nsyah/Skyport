@@ -41,7 +41,7 @@
 
     <!-- Map Type Toggle -->
     <div class="map-type-toggle">
-        <button class="type-btn active" data-type="dark" onclick="setMapType('dark')">Dark</button>
+        <button class="type-btn active" data-type="dark" onclick="setMapType('dark')">Light</button>
         <button class="type-btn" data-type="satellite" onclick="setMapType('satellite')">Satellite</button>
         <button class="type-btn" data-type="terrain" onclick="setMapType('terrain')">Terrain</button>
     </div>
